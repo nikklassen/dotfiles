@@ -8,7 +8,6 @@ packages:
     - gnu-time
     - go
     - gopls
-    - jj
     - jq
     - md5sha1sum
     - neovim

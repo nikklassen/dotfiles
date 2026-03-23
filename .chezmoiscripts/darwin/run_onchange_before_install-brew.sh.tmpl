@@ -10,6 +10,9 @@ brew "{{ . }}"
 {{ range .packages.brewCasks -}}
 cask "{{ . }}"
 {{ end -}}
+{{ if not .work }}
+brew "jj"
+{{ end -}}
 EOF
 
 {{- end -}}
