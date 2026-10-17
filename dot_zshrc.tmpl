@@ -224,14 +224,14 @@ function hex2dec() {
 }
 
 function fzf-history-widget-accept() {
-  fzf-history-widget
+  fzf-history-widget || return 1
   zle accept-line
 }
 zle     -N     fzf-history-widget-accept
 bindkey '^X^R' fzf-history-widget-accept
 
 function fzf-file-widget-accept() {
-  fzf-file-widget
+  fzf-file-widget || return 1
   zle accept-line
 }
 zle     -N     fzf-file-widget-accept
