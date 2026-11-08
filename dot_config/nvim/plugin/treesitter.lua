@@ -108,8 +108,6 @@ vim.api.nvim_create_autocmd('FileType', {
       ['ac'] = '@class.outer',
       ['i='] = '@assignment.rhs',
       ['a='] = '@assignment.outer',
-      ['al'] = '@call.outer',
-      ['il'] = '@call.inner',
       ['ap'] = '@block.outer',
       ['ip'] = '@block.inner',
     }
