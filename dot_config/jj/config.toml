@@ -46,7 +46,7 @@ edit-args = ["-N", "-p", "17376-17380", "$left", "$right", "$output"]
 [merge-tools.hunk]
 
 program = "nvim"
-edit-args = ["-c", "DiffEditor $left $right $output"]
+edit-args = ["-c", "HunkDiffEditor $left $right $output"]
 
 [merge-tools.nvimdiff]
 
