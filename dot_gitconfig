@@ -1,4 +1,5 @@
 [core]
+	autocrlf = input
 	excludesfile = ~/.gitignore_global
 	eol = lf
 	sshCommand = ssh

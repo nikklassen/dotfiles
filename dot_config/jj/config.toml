@@ -95,4 +95,4 @@ bookmark.move = '@'
 
 [working-copy]
 
-eol-conversion = "input-output"
+eol-conversion = "input"
