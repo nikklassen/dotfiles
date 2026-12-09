@@ -8,9 +8,3 @@ globalPackagesConfig:
     core-js:
       build: false
 minimumReleaseAge: 4320
-globalPackagesConfig:
-  allowBuilds:
-    '@anthropic-ai/claude-code': true
-    '@todoist/cli': false
-    core-js: false
-    workerd: true
