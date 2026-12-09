@@ -70,7 +70,7 @@ export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
 
 {{ if not .work }}
 export PNPM_HOME="$HOME/.local/share/pnpm"
-[[ -d "$PNPM_HOME" ]] && export PATH="$PNPM_HOME:$PATH"
+[[ -d "$PNPM_HOME" ]] && export PATH="${PNPM_HOME}/bin:$PATH"
 {{ end }}
 
 {{ if .wsl -}}
