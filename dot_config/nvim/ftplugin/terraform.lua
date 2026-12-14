@@ -1,1 +1,1 @@
-vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+vim.bo.indentexpr = require('nvim-treesitter').indentexpr
