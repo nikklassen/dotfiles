@@ -1,1 +1,10 @@
+globalPackagesConfig:
+  permissions:
+    '@anthropic-ai/claude-code':
+      build: false
+    agent-browser:
+      build: true
+      skills: true
+    core-js:
+      build: false
 minimumReleaseAge: 4320
