@@ -4,6 +4,7 @@
 	eol = lf
 	sshCommand = ssh
 	pager = delta
+	autocrlf = input
 [merge]
 	tool = diffconflicts
 	conflictstyle = diff3
