@@ -52,6 +52,17 @@
     executable = true
     path = "bws"
 
+[".local/bin/watchexec"]
+    {{- $arch := $x86_64Arch }}
+    {{- if eq $arch "arm64" -}}
+    {{-   $arch = "aarch64" -}}
+    {{- end }}
+    type = "archive-file"
+    url = {{ gitHubLatestReleaseAssetURL "watchexec/watchexec" (printf "watchexec-*-%s-unknown-linux-gnu.tar.xz" $arch) | quote }}
+    executable = true
+    stripComponents = 1
+    path = "watchexec"
+
 {{ end -}}
 
 [".local/bin/delta"]
